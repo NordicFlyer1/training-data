@@ -12,7 +12,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T10:52:10.930246",
+    "last_updated": "2026-12-19T15:43:24.243847",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.6.0"
@@ -76,18 +76,18 @@
     "current_metrics": {
       "weight_kg": 113.0,
       "resting_hr": 64,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null
+      "hrv": 23.0,
+      "sleep_quality": 3,
+      "sleep_hours": 8.45
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 28.7,
+    "recovery_index": 0.79,
+    "hrv_baseline_7d": 27.9,
     "rhr_baseline_7d": 61.3,
-    "hrv_baseline_28d": 32.3,
+    "hrv_baseline_28d": 32.0,
     "rhr_baseline_28d": 59.2,
-    "latest_hrv": null,
+    "latest_hrv": 23.0,
     "latest_rhr": 64,
     "acwr": null,
     "acwr_interpretation": null,
@@ -100,7 +100,7 @@
     "multi_sport_detected": false,
     "strain": null,
     "stress_tolerance": null,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.0,
     "tss_7d_total": 0,
     "tss_28d_total": 0,
     "zone_distribution_7d": {
@@ -202,9 +202,9 @@
     "p_max": 550,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T10:52:10.929635",
+    "calculation_timestamp": "2026-12-19T15:43:24.243053",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 0,
       "activities_28d": 0,
@@ -311,11 +311,11 @@
       "date": "2026-12-19",
       "weight_kg": null,
       "resting_hr": 64,
-      "hrv_rmssd": null,
+      "hrv_rmssd": 23.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 8.45,
+      "sleep_quality": 3,
+      "sleep_score": 69.0,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
@@ -328,7 +328,7 @@
     "total_training_hours": 0.0,
     "total_tss": 0,
     "activities_count": 0,
-    "avg_hrv": 28.7,
+    "avg_hrv": 27.9,
     "avg_resting_hr": 61.3
   },
   "race_calendar": {
